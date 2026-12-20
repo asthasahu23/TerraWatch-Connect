@@ -61,8 +61,9 @@ The application highlights abnormal sensor readings, plays an alarm, and can sen
 
 ### Video walkthrough
 
-[Dashboard Demo](https://drive.google.com/file/d/1Iy9b27-2fBUyaiudA6lGlZn3yOfDsdzF/view?usp=sharing)
-<a href="https://drive.google.com/file/d/1Iy9b27-2fBUyaiudA6lGlZn3yOfDsdzF/view?usp=sharing" target="_blank">Dashboard Demo</a>
+[![Watch Dashboard Demo](https://img.shields.io/badge/Watch-Dashboard%20Demo-red?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/1Iy9b27-2fBUyaiudA6lGlZn3yOfDsdzF/view?usp=sharing)
+
+*Ctrl + Click to open the video in a new tab.*
 
 <!-- Replace with the actual video link after upload. -->
 
