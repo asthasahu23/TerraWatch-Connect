@@ -7,7 +7,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 [Overview](#project-overview) · [Features](#key-features) · [Demonstration](#project-demonstration) · [Setup](#installation-and-setup) · [Research](#research-publication)
 
@@ -62,7 +61,7 @@ The application highlights abnormal sensor readings, plays an alarm, and can sen
 
 ### Video walkthrough
 
-> ![](https://drive.google.com/file/d/1Iy9b27-2fBUyaiudA6lGlZn3yOfDsdzF/view?usp=sharing)
+> ![sdfghjkl;](https://drive.google.com/file/d/1Iy9b27-2fBUyaiudA6lGlZn3yOfDsdzF/view?usp=sharing)
 
 <!-- Replace with the actual video link after upload. -->
 
