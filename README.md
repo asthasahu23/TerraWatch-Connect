@@ -62,7 +62,7 @@ The application highlights abnormal sensor readings, plays an alarm, and can sen
 
 ### Video walkthrough
 
-> Dashboard demonstration video — coming soon.
+> ![](https://drive.google.com/file/d/1Iy9b27-2fBUyaiudA6lGlZn3yOfDsdzF/view?usp=sharing)
 
 <!-- Replace with the actual video link after upload. -->
 
